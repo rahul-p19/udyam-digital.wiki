@@ -1,6 +1,6 @@
 ### Scene 1: The Problem Hook (0:00 – 0:25)
 - **Spoken Voiceover**:
-  > *"India has over 6 crore MSMEs, but for Accel Business, acquiring a small business takes 17.6 days, 3 anxious follow-up calls, and a massive ₹15,000 CAC. 93% of leads drop out due to slow sales visits, cryptic PDF quotes, and painful manual KYC.*
+  > *"India has over 6 crore Micro, Small and Medium Enterprises, but for Accel Business, acquiring a small business takes 17.6 days, 3 anxious follow-up calls, and a massive cost of acquisition of ₹15,000. 93% of leads drop out due to slow sales visits, cryptic PDF quotes, and painful manual KYC.*
   > 
   > *To solve this, we present **Project Udyam Digital**—making small businesses go digital in one single sitting."*
 
